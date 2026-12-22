@@ -4,6 +4,6 @@
 
 [[redirects]]
   from = "/*"
-  to = "https://kamilhayat.info/:splat"
+  to = "https://kamilhayat.com/:splat"
   status = 301
   force = true
